@@ -1,42 +1,87 @@
- <div align="center">
+<div align="center">
 
 # `XENON`
 
-### AI · COMPUTER VISION · ROBOTICS · SYSTEMS
+```text
+ ██╗  ██╗███████╗███╗   ██╗ ██████╗ ███╗   ██╗
+ ╚██╗██╔╝██╔════╝████╗  ██║██╔═══██╗████╗  ██║
+  ╚███╔╝ █████╗  ██╔██╗ ██║██║   ██║██╔██╗ ██║
+  ██╔██╗ ██╔══╝  ██║╚██╗██║██║   ██║██║╚██╗██║
+ ██╔╝ ██╗███████╗██║ ╚████║╚██████╔╝██║ ╚████║
+ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═══╝
+```
 
-**Building intelligent systems from pixels to motion.**
+**AI · COMPUTER VISION · ROBOTICS · SYSTEMS**
 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github)](https://github.com/unknown-xenon-star)
-[![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=3776AB)](https://python.org)
-[![C++](https://img.shields.io/badge/C%2B%2B-000?style=for-the-badge&logo=cplusplus&logoColor=00599C)](https://isocpp.org)
-[![OpenCV](https://img.shields.io/badge/OpenCV-000?style=for-the-badge&logo=opencv&logoColor=5C3EE8)](https://opencv.org)
+*Building intelligent systems from pixels to motion.*
 
 </div>
 
 ---
 
-## `01 / ABOUT`
+### `xenon@github ~ $ ./contributions.sh`
 
-I build and experiment with intelligent systems at the intersection of perception, computation, and physical systems.
+<div align="center">
 
-```text
-Computer Vision    →    3D Perception
-Robotics           →    Autonomous Systems
-AI / LLMs          →    Local Intelligence
-Embedded Systems   →    Hardware + Software
-```
+<img src="./contrib-heatmap.svg" alt="XENON's GitHub contribution graph, auto-refreshed daily" width="100%"/>
 
-I focus on understanding systems from their underlying algorithms to their implementation rather than treating tools as black boxes.
+</div>
 
 ---
 
-## `02 / CURRENTLY BUILDING`
+### `xenon@github ~ $ whoami`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ Stereo Vision
+```text
+name      : XENON
+role      : AI & Robotics Builder
+focus     : perception → computation → motion
+location  : India
+status    : building, testing, breaking
+
+$ cat interests.txt
+Computer Vision    →  3D Perception
+Robotics           →  Autonomous Systems
+AI / LLMs          →  Local Intelligence
+Embedded Systems   →  Hardware + Software
+```
+
+I focus on understanding systems from their underlying algorithms to their implementation rather than treating tools as black boxes.
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=unknown-xenon-star&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" alt="GitHub statistics" width="100%"/>
+
+<img src="https://streak-stats.demolab.com?user=unknown-xenon-star&theme=transparent&hide_border=true" alt="GitHub streak" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+### `xenon@github ~ $ ./links.sh`
+
+**Computer Vision Engineer · Roboticist · Local-AI Tinkerer**
+
+[![GitHub](https://img.shields.io/badge/GitHub-unknown--xenon--star-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/unknown-xenon-star)
+[![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)](https://python.org)
+[![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)](https://isocpp.org)
+[![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)](https://opencv.org)
+
+---
+
+### `xenon@github ~ $ ps aux | grep building`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 👁️ Stereo Vision
 
 ```text
 Stereo Cameras
@@ -59,7 +104,7 @@ Confidence Fusion
 </td>
 <td width="50%" valign="top">
 
-### 🚁 Autonomous Navigation
+#### 🚁 Autonomous Navigation
 
 ```text
 Camera + IMU
@@ -84,7 +129,7 @@ Navigation
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Local AI
+#### 🧠 Local AI
 
 ```text
 Models
@@ -103,7 +148,7 @@ Exploring lightweight local inference, LLM internals, model optimization, and ag
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Embedded Robotics
+#### 🤖 Embedded Robotics
 
 ```text
 Sensors
@@ -123,35 +168,39 @@ STM32 · ESP32 · PID Control · Motor Drivers · Sensor Integration
 
 ---
 
-## `03 / TECH STACK`
+### `xenon@github ~ $ ls ./stack`
 
-**Languages**
+```text
+languages/    python  c++  c  javascript
+ai_cv/        pytorch  opencv  yolo  numpy
+robotics/     linux  cuda  git  stm32  esp32
+```
 
 ![Python](https://img.shields.io/badge/Python-111?style=flat-square&logo=python)
 ![C++](https://img.shields.io/badge/C%2B%2B-111?style=flat-square&logo=cplusplus)
 ![C](https://img.shields.io/badge/C-111?style=flat-square&logo=c)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?style=flat-square&logo=javascript)
-
-**AI & Computer Vision**
-
 ![PyTorch](https://img.shields.io/badge/PyTorch-111?style=flat-square&logo=pytorch)
 ![OpenCV](https://img.shields.io/badge/OpenCV-111?style=flat-square&logo=opencv)
 ![YOLO](https://img.shields.io/badge/YOLO-111?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-111?style=flat-square&logo=numpy)
-
-**Robotics & Systems**
-
 ![Linux](https://img.shields.io/badge/Linux-111?style=flat-square&logo=linux)
 ![CUDA](https://img.shields.io/badge/CUDA-111?style=flat-square&logo=nvidia)
 ![Git](https://img.shields.io/badge/Git-111?style=flat-square&logo=git)
 ![STM32](https://img.shields.io/badge/STM32-111?style=flat-square)
 ![ESP32](https://img.shields.io/badge/ESP32-111?style=flat-square&logo=espressif)
 
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=unknown-xenon-star&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Most used languages" height="170"/>
+
+</div>
+
 ---
 
-## `04 / SELECTED WORK`
+### `xenon@github ~ $ cat selected_work.md`
 
-### ◉ Dynamic-Baseline Stereo Vision
+#### ◉ Dynamic-Baseline Stereo Vision
 
 **Confidence-aware depth estimation with adaptive feedback.**
 
@@ -173,13 +222,13 @@ STM32 · ESP32 · PID Control · Motor Drivers · Sensor Integration
 
 Focus areas: disparity quality, confidence fusion, camera calibration, and confidence-driven baseline adjustment.
 
-### ◉ GPS-Free Drone Navigation
+#### ◉ GPS-Free Drone Navigation
 
 Exploring a perception and navigation pipeline:
 
 `Camera → VIO → Sensor Fusion → SLAM → 3D Mapping → Navigation`
 
-### ◉ Lightweight Local AI
+#### ◉ Lightweight Local AI
 
 - Local LLM inference
 - Model quantization and optimization
@@ -190,65 +239,39 @@ Exploring a perception and navigation pipeline:
 
 ---
 
-## `05 / RESEARCH INTERESTS`
+### `xenon@github ~ $ tree ./research_interests`
 
 ```text
-COMPUTER VISION
-├── Stereo Vision
-├── Depth Estimation
-├── Visual Odometry
-├── SLAM
-└── 3D Reconstruction
-
-ARTIFICIAL INTELLIGENCE
-├── Deep Learning
-├── Transformers & LLMs
-├── AI Agents
-└── Model Optimization
-
-ROBOTICS & CONTROL
-├── Autonomous Navigation
-├── Sensor Fusion
-├── Embedded Control
-└── Human-Machine Interaction
+research_interests/
+├── computer_vision/
+│   ├── stereo_vision
+│   ├── depth_estimation
+│   ├── visual_odometry
+│   ├── slam
+│   └── 3d_reconstruction
+├── artificial_intelligence/
+│   ├── deep_learning
+│   ├── transformers_llms
+│   ├── ai_agents
+│   └── model_optimization
+└── robotics_control/
+    ├── autonomous_navigation
+    ├── sensor_fusion
+    ├── embedded_control
+    └── human_machine_interaction
 ```
 
 ---
 
-## `06 / GITHUB ANALYTICS`
-
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=unknown-xenon-star&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" height="170" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=unknown-xenon-star&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" height="170" alt="Most used programming languages"/>
-
-</div>
-
----
-
-## `07 / CONTRIBUTIONS`
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=unknown-xenon-star&theme=transparent&hide_border=true)
-
-</div>
-
----
-
-## `08 / CONNECT`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github)](https://github.com/unknown-xenon-star)
-
-<br>
 
 ```text
+$ ./loop.sh
 BUILD → TEST → BREAK → UNDERSTAND → REBUILD
 ```
 
-### `⚡ Build it. Understand it. Break it.`
+**⚡ Build it. Understand it. Break it.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github)](https://github.com/unknown-xenon-star)
 
 </div>
