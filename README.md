@@ -1,19 +1,6 @@
 <div align="center">
 
-# `XENON`
-
-```text
- ██╗  ██╗███████╗███╗   ██╗ ██████╗ ███╗   ██╗
- ╚██╗██╔╝██╔════╝████╗  ██║██╔═══██╗████╗  ██║
-  ╚███╔╝ █████╗  ██╔██╗ ██║██║   ██║██╔██╗ ██║
-  ██╔██╗ ██╔══╝  ██║╚██╗██║██║   ██║██║╚██╗██║
- ██╔╝ ██╗███████╗██║ ╚████║╚██████╔╝██║ ╚████║
- ╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═══╝
-```
-
-**AI · COMPUTER VISION · ROBOTICS · SYSTEMS**
-
-*Building intelligent systems from pixels to motion.*
+<img src="./xenon-banner.svg" alt="XENON - AI, Computer Vision, Robotics, Systems" width="100%"/>
 
 </div>
 
